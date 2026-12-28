@@ -28,7 +28,7 @@ classifiers = [
 ]
 
 dependencies = [
-    "fastmcp>=2.10.5",
+    "fastmcp>=3.4.10",
     "multiconn-archicad==0.7.0",
     "uvicorn>=0.35.0",
 ]
